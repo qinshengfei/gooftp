@@ -1,8 +1,12 @@
 # GooFTP
 
+[官网](https://gooftp.qinshengfei.workers.dev/) · [使用指南](https://gooftp.qinshengfei.workers.dev/guide/) · [更新日志](https://gooftp.qinshengfei.workers.dev/releases/) · [隐私说明](https://gooftp.qinshengfei.workers.dev/privacy/)
+
 为 Apple 芯片 Mac 打造的双栏 FTP / SFTP 客户端。左边浏览本机，右边打开服务器目录，上传前可以核对站点、目标路径和同名文件。
 
 **尚未开放下载。** 安装包通过 Apple 公证并完成安装验证后，将在 [GitHub Releases](https://github.com/qinshengfei/gooftp/releases) 发布 DMG、SHA-256 校验值和版本说明。本仓库用于产品说明和版本分发。
+
+[![GooFTP 双栏工作区与传输队列](https://gooftp.qinshengfei.workers.dev/assets/workspace.webp)](https://gooftp.qinshengfei.workers.dev/)
 
 ## 主要功能
 
