@@ -1,12 +1,16 @@
 # GooFTP
 
-[官网](https://gooftp.qinshengfei.workers.dev/) · [使用指南](https://gooftp.qinshengfei.workers.dev/guide/) · [更新日志](https://gooftp.qinshengfei.workers.dev/releases/) · [隐私说明](https://gooftp.qinshengfei.workers.dev/privacy/)
+[官网](https://gooftp.cn/) · [使用指南](https://gooftp.cn/guide/) · [更新日志](https://gooftp.cn/releases/) · [隐私说明](https://gooftp.cn/privacy/)
 
 为 Apple 芯片 Mac 打造的双栏 FTP / SFTP 客户端。左边浏览本机，右边打开服务器目录，上传前可以核对站点、目标路径和同名文件。
 
-**尚未开放下载。** 安装包通过 Apple 公证并完成安装验证后，将在 [GitHub Releases](https://github.com/qinshengfei/gooftp/releases) 发布 DMG、SHA-256 校验值和版本说明。本仓库用于产品说明和版本分发。
+**GooFTP 0.6.1 预览版现已开放试用。** 仅支持 Apple 芯片和 macOS 14 及以上版本。应用使用本地临时签名，未使用 Developer ID 签名，未经 Apple 公证，macOS 可能阻止打开。请先核对 SHA-256，并使用测试站点和文件副本试用。
 
-[![GooFTP 双栏工作区与传输队列](https://gooftp.qinshengfei.workers.dev/assets/workspace.webp)](https://gooftp.qinshengfei.workers.dev/)
+[下载预览版 DMG（4.31 MiB）](https://github.com/qinshengfei/gooftp/releases/download/v0.6.1/GooFTP-0.6.1-arm64.dmg) · [校验值、安装说明和已知限制](https://github.com/qinshengfei/gooftp/releases/tag/v0.6.1)
+
+本仓库用于产品说明和版本分发。GitHub 自动生成的 Source code 压缩包仅包含公开项目说明。
+
+[![GooFTP 双栏工作区与传输队列](https://gooftp.cn/assets/workspace.webp)](https://gooftp.cn/)
 
 ## 主要功能
 
@@ -16,7 +20,7 @@
 
 ## 系统与协议
 
-需要搭载 Apple 芯片的 Mac，运行 macOS 14 或更高版本。建议优先使用 SFTP。当前开发版的 FTP 支持被动模式浏览及普通文件上传、下载，暂不支持主动模式、断点续传或覆盖已有文件。
+需要搭载 Apple 芯片的 Mac，运行 macOS 14 或更高版本。建议优先使用 SFTP。当前预览版的 FTP 支持被动模式浏览及普通文件上传、下载，暂不支持主动模式、断点续传或覆盖已有文件。
 
 ## 反馈问题
 
