@@ -1,12 +1,12 @@
 # GooFTP
 
-[官网](https://gooftp.cn/) · [使用指南](https://gooftp.cn/guide/) · [更新日志](https://gooftp.cn/releases/) · [隐私说明](https://gooftp.cn/privacy/)
+[官网](https://gooftp.cn/) · [English](https://gooftp.cn/en/) · [使用指南](https://gooftp.cn/guide/) · [更新日志](https://gooftp.cn/releases/) · [隐私说明](https://gooftp.cn/privacy/)
 
 为 Apple 芯片 Mac 打造的双栏 FTP / SFTP 客户端。左边浏览本机，右边打开服务器目录，上传前可以核对站点、目标路径和同名文件。
 
-**GooFTP 0.8.0 预览版现已开放试用。** 仅支持 Apple 芯片和 macOS 14 及以上版本。应用使用本地临时签名，未使用 Developer ID 签名，未经 Apple 公证，macOS 可能阻止打开。请先核对 SHA-256，并使用测试站点和文件副本试用。
+**GooFTP 0.9.0 预览版现已开放试用。** 仅支持 Apple 芯片和 macOS 14 及以上版本。应用使用本地临时签名，未使用 Developer ID 签名，未经 Apple 公证，macOS 可能阻止打开。请先核对 SHA-256，并使用测试站点和文件副本试用。
 
-[下载预览版 DMG（4.44 MiB）](https://github.com/qinshengfei/gooftp/releases/download/v0.8.0/GooFTP-0.8.0-arm64.dmg) · [校验值、安装说明和已知限制](https://github.com/qinshengfei/gooftp/releases/tag/v0.8.0)
+[下载预览版 DMG（4.85 MiB）](https://github.com/qinshengfei/gooftp/releases/download/v0.9.0/GooFTP-0.9.0-arm64.dmg) · [校验值、安装说明和已知限制](https://github.com/qinshengfei/gooftp/releases/tag/v0.9.0)
 
 本仓库用于产品说明和版本分发。GitHub 自动生成的 Source code 压缩包仅包含公开项目说明。
 
@@ -14,6 +14,9 @@
 
 ## 主要功能
 
+- **中英文界面**　在设置中即时切换语言，保留标签和连接。
+- **浏览与查找**　按空格预览文件，按 ⇧⌘F 搜索远程子目录。可收藏常用目录、同步浏览和对比当前层差异。
+- **编辑和拖放**　双击 SFTP 文本文件进行编辑，按 ⌘S 保存并回传。可在 Finder 和远程面板之间拖放文件。
 - **迁移站点**　导入 FileZilla 导出的 XML，预览分组、选择站点并处理重复项。
 - **切换站点**　在多个标签间切换，点击路径中的文件夹名返回对应目录，分别拖动两侧目录树调整宽度。
 - **管理登录信息**　在本机保存、查看和修改 FTP 与 SFTP 密码。已解锁 Mac 的使用者也能查看。详见[隐私说明](https://gooftp.cn/privacy/)。
